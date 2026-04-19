@@ -6,8 +6,8 @@ export default {
   ],
   theme: {
     screens: {
-      'md': '1024px',
       'xl': '1440px',
+      'md': '1024px',
     },
     extend: {
       colors: {
